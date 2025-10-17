@@ -23,12 +23,12 @@
                     معتبر است.
                 </div>
             </div>
-            <!-- نام خوانوادگی -->
+            <!-- نام خانوادگی -->
             <div class="col-12 col-md-4">
-                <label for="last" class="form-label">نام خوانوادگی</label>
+                <label for="last" class="form-label">نام خانوادگی</label>
                 <input type="text" class="form-control" id="last" pattern="^[\u0600-\u06FF\s]+$" placeholder="قاسمی" oninput="checkLast()" required>
                 <div class="invalid-feedback" id="last-feed">
-                    نام خوانوادگی خود را وارد کنید.
+                    نام خانوادگی خود را وارد کنید.
                 </div>
                 <div class="valid-feedback">
                     معتبر است.
@@ -59,7 +59,7 @@
             <!-- رمز -->
             <div class="col-12 col-md-4">
                 <label for="pass" class="form-label">رمز</label>
-                <input type="password" class="form-control" id="pass" pattern="(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{9,}$" placeholder="R#p$2wZq!" oninput="checkPass()" required>
+                <input type="password" class="form-control" id="pass" pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@!_#\$%\^&\*]).{8,}$" placeholder="R#p$2wZq!" oninput="checkPass()" required>
                 <div class="invalid-feedback" id="pass-feed">
                     رمز را وارد کنید
                 </div>
@@ -131,7 +131,6 @@
 
             }
             else{
-                feedback.textContent ="معتبر است."
                 inputnum.classList.remove("is-invalid")
                 inputnum.classList.add("is-valid")
                 return true
@@ -163,7 +162,6 @@
             }
             else{
                 
-                feedback.textContent ="معتبر است."
                 inputnPass.classList.remove("is-invalid")
                 inputnPass.classList.add("is-valid")
                 return true;
@@ -191,7 +189,6 @@
                 inputFN.classList.remove("is-valid")
                 return false;
             }else{
-                feedback.textContent ="معتبر است."
                 inputFN.classList.remove("is-invalid")
                 inputFN.classList.add("is-valid")
                 return true;
@@ -219,7 +216,6 @@
                 inputLN.classList.remove("is-valid")
                 return false;
             }else{
-                feedback.textContent ="معتبر است."
                 inputLN.classList.remove("is-invalid")
                 inputLN.classList.add("is-valid")
                 return true;
@@ -241,7 +237,6 @@
                 inputLN.classList.remove("is-valid")
                 return false;
             }else{
-                feedback.textContent ="معتبر است."
                 inputLN.classList.remove("is-invalid")
                 inputLN.classList.add("is-valid")
                 return true;
